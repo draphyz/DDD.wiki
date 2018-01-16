@@ -12,6 +12,8 @@ Only a lightweight version of CQRS (no data projection, one data store) has been
 
 The envisaged model reflects the lifecycle of a medical prescription and, in particular, of a pharmaceutical prescription. This lifecycle can be resumed by the following diagram.
 
+[[https://github.com/draphyz/DDD/blob/master/Doc/PrescriptionLifecycle.png|alt=Prescription Lifecycle]]
+
 The current model only takes into account use cases related to the prescriber : creation and revocation of a prescription.
 
 _Command Model_
@@ -26,9 +28,13 @@ The mapping between the domain model and the state model has been inspired from 
 
 The interactions between main components on the command-side can be represented as follows :
 
+[[https://github.com/draphyz/DDD/blob/master/Doc/CommandComponents.png|alt=Command Components]]
+
 _Query Model_
 
 As mentioned above, command and query data stores are not differentiated but the architecture on the query-side is simplified (as shown on the following diagram). The query-side is composed of simple Data Transfer Objects mapped to the database by using the Micro ORM Dapper.
+
+[[https://github.com/draphyz/DDD/blob/master/Doc/QueryComponents.png|alt=Query Components]]
 
 **Projects**
 
