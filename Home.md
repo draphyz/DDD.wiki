@@ -38,10 +38,10 @@ As mentioned above, command and query data stores are not differentiated but the
 
 **Projects**
 
-Libraries are distributed by component (bounded context) and then by layer :
+Libraries are distributed by component (bounded context) :
 
 - The "Core" libraries include the core components (Entity, ValueObject, CommandHandler, ...) necessary to implement the approach DDD according to the architectural pattern CQRS.
 - The "Common" libraries include common components (EmailAddress, FullName, ...) that can be reused in multiple bounded contexts (shared kernel).
 - The "HealthcareDelivery" libraries include components related to the context of healthcare delivery.
 
-The application layer can be tested by using the project "DDD.HealthcareDelivery.Application.IntegrationTests".
+The application layer can be tested by using the project "DDD.HealthcareDelivery.IntegrationTests".
