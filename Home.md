@@ -20,7 +20,7 @@ _Command Model_
 
 The command model takes various forms depending on the observed layer :
 
-- The domain model represents the business model. It incorporates both behavior and data, and is composed of entities and value objects. The internal state of entities is fully encapsulated (no public getters and setters).
+- The domain model represents the business model. It incorporates both behavior and data, and is composed of entities and value objects.
 - The state model represents the state of the domain model. It incorporates only data and is composed of simple objects with public getters and setters.
 - The data model is represented by the database. Sql scripts to generate the database (Sql Server and Oracle) are provided in the project "DDD.HealthcareDelivery.Application.IntegrationTests".
 
