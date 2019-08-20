@@ -12,7 +12,7 @@ Only a lightweight version of CQRS (no data projection, one data store) has been
 
 The envisaged model reflects the lifecycle of a medical prescription and, in particular, of a pharmaceutical prescription. This lifecycle can be resumed by the following diagram.
 
-[[https://github.com/draphyz/DDD/blob/master/Doc/PrescriptionLifecycle.png|alt=Prescription Lifecycle]]
+[[https://github.com/draphyz/DDD/blob/entityframework/Doc/PrescriptionLifecycle.png|alt=Prescription Lifecycle]]
 
 The current model only takes into account use cases related to the prescriber : creation and revocation of a prescription.
 
