@@ -18,13 +18,17 @@ The current model only takes into account use cases related to the prescriber : 
 
 _Command Model_
 
-The command model takes various forms depending on the observed layer :
+On the write-side, a rich domain model has been used to encapsulate the business logic and to control the creation of domain events. This model represents the business model. It incorporates both behavior and data, and is composed of entities and value objects. 
 
-- The domain model represents the business model. It incorporates both behavior and data, and is composed of entities and value objects.
-- The state model represents the state of the domain model. It incorporates only data and is composed of simple objects with public getters and setters.
-- The data model is represented by the database. Sql scripts to generate the database (Sql Server and Oracle) are provided in the project "DDD.HealthcareDelivery.Application.IntegrationTests".
+The domain modeling has been focused on two important aspects :
+-	Encapsulation (to ensure that the aggregate is in a consistent state at all times)
+-	Separation of concerns (also known as persistence ignorance)
 
-The mapping between the domain model and the state model has been inspired from the Memento pattern to capture the internal state of the domain model without violating encapsulation (method ToState()). The mapping between the state model and the data model has been realized by using Entity Framework (Code First, configuration classes).
+Therefore, the domain model has been implemented as an object model without public setters and by hiding some information (like database identifiers for the value objects).  Entity inheritance and value object inheritance has been both used and some value types like enumerations has been implemented as value objects.
+
+Two options has been considered to map the domain objects to the database tables :
+-	Mapping the domain model directly to the database by using a flexible and mature ORM like NHibernate 5.
+-	Mapping the domain model to an intermediate model (state or persistence model) and then mapping the intermediate model to the database by using a less flexible and mature ORM like Entity Framework 6.
 
 The interactions between main components on the command-side can be represented as follows :
 
