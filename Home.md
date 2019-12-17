@@ -35,7 +35,7 @@ Two options has been considered to map the domain objects to the database tables
 
 [[https://github.com/draphyz/DDD/blob/entityframework/Doc/EntityFrameworkMapping.png|alt=Entity Framework Mapping]]
 
-By comparing the purity/complexity ratios of the two options, the first option is preferred to map the domain model to the database.
+By comparing the purity/complexity ratios of the two options, the first option is preferred to map the domain model to the database. In the branch "NHibernate", some minor changes have been made to the domain model, such as adding protected constructors or private setters.
 
 The interactions between main components on the command-side can be represented as follows :
 
