@@ -27,8 +27,8 @@ The domain modeling has been focused on two important aspects :
 Therefore, the domain model has been implemented as an object model without public setters and by hiding some information (like database identifiers for the value objects).  Entity inheritance and value object inheritance has been both used and some value types like enumerations has been implemented as value objects.
 
 Two options has been considered to map the domain objects to the database tables :
--	Mapping the domain model directly to the database by using a flexible and mature ORM like NHibernate 5.
--	Mapping the domain model to an intermediate model (state or persistence model) and then mapping the intermediate model to the database by using a less flexible and mature ORM like Entity Framework 6.
+-	Mapping the domain model directly to the database by using a flexible and mature ORM like NHibernate 5 (branch nhibernate).
+-	Mapping the domain model to an intermediate model (state or persistence model) and then mapping the intermediate model to the database by using a less flexible and mature ORM like Entity Framework 6 (branch entityframework).
 
 The interactions between main components on the command-side can be represented as follows :
 
