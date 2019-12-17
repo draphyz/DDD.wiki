@@ -35,6 +35,8 @@ Two options has been considered to map the domain objects to the database tables
 
 [[https://github.com/draphyz/DDD/blob/entityframework/Doc/EntityFrameworkMapping.png|alt=Entity Framework Mapping]]
 
+By comparing the purity/complexity ratios of the two options, the first option is preferred to map the domain model to the database.
+
 The interactions between main components on the command-side can be represented as follows :
 
 [[https://github.com/draphyz/DDD/blob/entityframework/Doc/CommandComponents.png|alt=Command Components]]
