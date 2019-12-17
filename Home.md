@@ -28,7 +28,12 @@ Therefore, the domain model has been implemented as an object model without publ
 
 Two options has been considered to map the domain objects to the database tables :
 -	Mapping the domain model directly to the database by using a flexible and mature ORM like NHibernate 5 (branch nhibernate).
+
+[[https://github.com/draphyz/DDD/blob/entityframework/Doc/NHibernateMapping.png|alt=NHibernate Mapping]]
+
 -	Mapping the domain model to an intermediate model (state or persistence model) and then mapping the intermediate model to the database by using a less flexible and mature ORM like Entity Framework 6 (branch entityframework).
+
+[[https://github.com/draphyz/DDD/blob/entityframework/Doc/EntityFrameworkMapping.png|alt=Entity Framework Mapping]]
 
 The interactions between main components on the command-side can be represented as follows :
 
