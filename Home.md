@@ -56,3 +56,9 @@ Libraries are distributed by component (bounded context) :
 - The "HealthcareDelivery" libraries include components related to the context of healthcare delivery.
 
 The application layer can be tested by using the project "DDD.HealthcareDelivery.IntegrationTests".
+
+**Cross-cutting concerns**
+
+The decorator pattern is especially useful in CQRS to handle cross-cutting concerns such as logging or error handling. Command or query handlers (small interfaces) can be easily decorated. You will find some examples of decorators in the projects "DDD.Core.Polly" or "DDD.Core".
+
+
